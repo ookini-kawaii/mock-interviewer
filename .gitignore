@@ -1,0 +1,12 @@
+# 简历文件（隐私）
+*.pdf
+*.docx
+*.doc
+
+# Python
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
