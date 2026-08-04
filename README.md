@@ -11,13 +11,36 @@
 
 ## 版本
 
-当前版本：**0.1.0**（版本记录见 [CHANGELOG.md](CHANGELOG.md)）
+当前版本：**0.1.1**（版本记录见 [CHANGELOG.md](CHANGELOG.md)）
 
 版本号约定：`0.X.0 → 0.X.1 → ... → 0.X.9 → 0.(X+1).0`，方便快速确认每次更新。
 
 ## 安装方式
 
-### 方式一：安装脚本（推荐）
+### 方式一：让 AI 安装（推荐，最省事）
+
+把下面这段提示词复制给你的 AI（Trae / Cursor / Claude Code 等），它就会自动完成安装：
+
+```text
+请帮我把「模拟面试 Skill 套件」安装到当前工程。
+
+仓库地址：https://github.com/ookini-kawaii/mock-interviewer
+
+需要安装的内容（位于仓库 .trae/skills/ 目录下）：
+- mock-interviewer/   严格面试官 Skill
+- interview-coach/    面试教练 Skill
+- _shared/            两个 Skill 共享的简历解析逻辑（必须一并安装）
+
+操作步骤：
+1. 从上面的仓库下载 .trae/skills/ 下的全部内容（可 clone 仓库或通过 GitHub API 获取）
+2. 把这三个文件夹放到当前工程的 .trae/skills/ 目录下（目录不存在就创建）
+3. 确认 _shared 文件夹也复制了，否则两个 Skill 都无法正常解析简历
+4. 安装完成后提示我重启 Trae IDE 或刷新 Skill 列表
+
+安装后用法：上传简历说「帮我模拟面试」启动面试官；面试中卡住说「不会」切换教练。
+```
+
+### 方式二：安装脚本
 
 在仓库根目录执行 PowerShell 脚本：
 
@@ -36,7 +59,7 @@
 
 > 若提示执行策略受限，先运行：`Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`
 
-### 方式二：手动复制
+### 方式三：手动复制
 
 将 `.trae/skills/` 下的对应文件夹复制到你的 Trae 工程目录的 `.trae/skills/` 下即可。注意 `_shared` 目录是两个 Skill 共享的简历解析逻辑，需一并复制。
 
