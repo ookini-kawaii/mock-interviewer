@@ -41,13 +41,9 @@ description: "面试教练/辅助 Skill。当用户在模拟面试中卡住、�
 
 ### 第二步：简历解析（如果尚未解析）
 
-如果简历还未被读取，先读取简历文件：
+如果简历还未被读取，先按共享逻辑解析简历：**使用 `Read` 工具读取 `.trae/skills/_shared/resume-parsing.md`**，按其中说明执行。
 
-- PDF 文件：使用 `run_mcp` 调用 `mcp_pdf-reader-mcp` 的 `read_pdf` 工具，或通过 Python `pdfplumber` 库提取
-- DOCX/DOC 文件：使用 `Read` 工具直接读取
-- TXT/MD 文件：使用 `Read` 工具直接读取
-
-提取关键信息：工作经历、项目经验、技能栈、成就数据、教育背景。
+简要说明：根据文件格式（PDF 走 `mcp_pdf-reader-mcp` 的 `read_pdf`；DOCX/DOC/TXT/MD 走 `Read`）读取简历，提取工作经历、项目经验、技能栈、成就数据、教育背景。
 
 **如果无法读取简历**（如文件格式不支持或工具不可用），请用户直接粘贴简历文本或口述关键经历。
 
