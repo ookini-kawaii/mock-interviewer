@@ -1,5 +1,10 @@
 # mock-interviewer
 
+[![Version](https://img.shields.io/badge/version-v0.1.1-EA6B2D)](CHANGELOG.md)
+[![Skills](https://img.shields.io/badge/skills-2-7B61FF)](.trae/skills/)
+[![Trae](https://img.shields.io/badge/Trae-Skills-00A6FF)](.trae/skills/)
+[![Last Commit](https://img.shields.io/github/last-commit/ookini-kawaii/mock-interviewer?label=last%20commit)](https://github.com/ookini-kawaii/mock-interviewer/commits/main)
+
 基于 Trae IDE 的模拟面试 Skill 套件。
 
 ## 包含 Skill
