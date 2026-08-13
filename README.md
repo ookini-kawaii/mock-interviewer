@@ -2,6 +2,8 @@
 
 [![Version](https://img.shields.io/badge/version-v0.1.1-EA6B2D)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-2-7B61FF)](.trae/skills/)
+[![CI](https://github.com/ookini-kawaii/mock-interviewer/actions/workflows/ci.yml/badge.svg)](https://github.com/ookini-kawaii/mock-interviewer/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Trae](https://img.shields.io/badge/Trae-Skills-00A6FF)](.trae/skills/)
 [![Last Commit](https://img.shields.io/github/last-commit/ookini-kawaii/mock-interviewer?label=last%20commit)](https://github.com/ookini-kawaii/mock-interviewer/commits/main)
 
