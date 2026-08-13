@@ -1,0 +1,25 @@
+name: 功能建议
+description: 提议新的面试场景、评价能力或安装改进
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: role
+    attributes:
+      label: 目标岗位或场景
+      placeholder: 网络安全工程师 / 技术面试
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 要解决的问题
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+      description: 说明期望的提问、反馈或评分行为。
+    validations:
+      required: true
