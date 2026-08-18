@@ -1,6 +1,6 @@
 # mock-interviewer
 
-[![Version](https://img.shields.io/badge/version-v0.3.0-EA6B2D)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-v0.3.1-EA6B2D)](CHANGELOG.md)
 [![Skills](https://img.shields.io/badge/skills-3-7B61FF)](.trae/skills/)
 [![CI](https://github.com/ookini-kawaii/mock-interviewer/actions/workflows/ci.yml/badge.svg)](https://github.com/ookini-kawaii/mock-interviewer/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -34,7 +34,7 @@ MCP 启动命令：`python -m mock_interviewer_exporter.server`
 
 ## 版本
 
-当前版本：**0.3.0**（版本记录见 [CHANGELOG.md](CHANGELOG.md)）
+当前版本：**0.3.1**（版本记录见 [CHANGELOG.md](CHANGELOG.md)）
 
 版本号约定：`0.X.0 → 0.X.1 → ... → 0.X.9 → 0.(X+1).0`，方便快速确认每次更新。
 

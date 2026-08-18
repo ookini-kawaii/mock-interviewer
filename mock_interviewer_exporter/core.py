@@ -8,6 +8,8 @@ import os
 import re
 from typing import Iterable
 
+from .follow_up_answers import FOLLOW_UP_ANSWERS
+
 
 SECTION_ALIASES: dict[str, tuple[str, ...]] = {
     "work_experience": ("工作经历", "工作经验", "职业经历", "任职经历", "experience", "work experience"),
@@ -962,6 +964,17 @@ def _dedupe_blocks(blocks: Iterable[QuestionBlock]) -> list[QuestionBlock]:
     return result
 
 
+def _follow_up_answer(question: str) -> str:
+    """Return a brief reference answer for a follow-up question."""
+    answer = FOLLOW_UP_ANSWERS.get(question.strip())
+    if answer:
+        return answer
+    return (
+        "回答时先给出结论，再补充关键原理或排查步骤，"
+        "最后结合简历里的具体场景举例说明。"
+    )
+
+
 def _section_summary(snapshot: ResumeSnapshot) -> list[str]:
     lines: list[str] = []
     for section in ("project_experience", "skills", "internship", "education"):
@@ -1177,7 +1190,8 @@ def build_report(snapshot: ResumeSnapshot, question_count: int = 18, title: str 
             ]
         )
         for item in block.follow_ups[:3]:
-            lines.append(f"- {item}")
+            lines.append(f"- **{item}**")
+            lines.append(f"  - 参考答案：{_follow_up_answer(item)}")
         lines.append("")
         question_index += 1
 
