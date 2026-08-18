@@ -4,6 +4,28 @@
 
 ---
 
+## [0.3.0] - 2026-08-18
+
+### Added
+- 简历导出器新增岗位方向自动识别：网络工程师、安服与渗透、通用技术
+- 新增安服与渗透题库，覆盖 SQL 注入、XSS、文件上传、Web 登录框测试、应急响应、WAF/防火墙、Linux 日志与 HTTPS
+- 新增安服项目深挖题，覆盖授权渗透测试流程、Windows/域环境基础和 Web 项目安全
+
+### Changed
+- 技能、项目和实习经历在岗位识别中权重更高，避免仅因“网络安全”字样误判方向
+- 导出文件名和文档标题按识别岗位生成，例如“安服与渗透技术面题库”
+
+## [0.2.0] - 2026-08-18
+
+### Added
+- 新增 `resume-to-interview-md` Skill，可把简历导出为 Markdown 面试题库并保存到桌面
+- 新增 `mock_interviewer_exporter` 通用导出器，提供 CLI `mock-interviewer-export` 和 MCP Tool `generate_resume_interview_md`
+- 新增 `tests/test_exporter.py`，覆盖简历解析、Markdown 生成和输出路径逻辑
+
+### Changed
+- README 增加通用 CLI / MCP 入口说明，Skills 数量更新为 3
+- CONTRIBUTING 增加导出器相关检查项
+
 ## [0.1.1] - 2026-08-04
 
 ### Added

@@ -1,6 +1,6 @@
 ﻿<#
 .SYNOPSIS
-  安装 mock-interviewer / interview-coach Skill 到指定的 Trae 工程。
+  安装 mock-interviewer / interview-coach / resume-to-interview-md Skill 到指定的 Trae 工程。
 
 .DESCRIPTION
   将本仓库 .trae/skills 下的 Skill 文件夹（含 _shared 共享目录）复制到目标

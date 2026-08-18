@@ -8,7 +8,9 @@
 
 - `.trae/skills/mock-interviewer/SKILL.md`
 - `.trae/skills/interview-coach/SKILL.md`
+- `.trae/skills/resume-to-interview-md/SKILL.md`
 - `.trae/skills/_shared/resume-parsing.md`
+- `mock_interviewer_exporter/core.py`
 
 PowerShell 安装脚本应通过语法解析：
 
@@ -26,6 +28,7 @@ if ($errors.Count -gt 0) { throw ($errors | Out-String) }
 
 - 使用虚构或充分脱敏的简历验证，不提交真实联系方式、证件信息或求职隐私。
 - 两个入口 Skill 共用的逻辑优先放入 `_shared`，避免行为漂移。
+- 导出器的 Markdown 结构、文件命名和桌面路径逻辑变更时，同步更新 README 与测试。
 - 评分标准应具体、可解释，不基于与岗位无关的个人属性。
 - 安装方式、目录结构或使用流程变化时同步更新 README。
 - PR 保持单一目的，说明验证场景和结果。

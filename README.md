@@ -1,13 +1,13 @@
 # mock-interviewer
 
-[![Version](https://img.shields.io/badge/version-v0.1.1-EA6B2D)](CHANGELOG.md)
-[![Skills](https://img.shields.io/badge/skills-2-7B61FF)](.trae/skills/)
+[![Version](https://img.shields.io/badge/version-v0.3.0-EA6B2D)](CHANGELOG.md)
+[![Skills](https://img.shields.io/badge/skills-3-7B61FF)](.trae/skills/)
 [![CI](https://github.com/ookini-kawaii/mock-interviewer/actions/workflows/ci.yml/badge.svg)](https://github.com/ookini-kawaii/mock-interviewer/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Trae](https://img.shields.io/badge/Trae-Skills-00A6FF)](.trae/skills/)
 [![Last Commit](https://img.shields.io/github/last-commit/ookini-kawaii/mock-interviewer?label=last%20commit)](https://github.com/ookini-kawaii/mock-interviewer/commits/main)
 
-基于 Trae IDE 的模拟面试 Skill 套件。
+基于 Trae IDE 的模拟面试 Skill 套件，同时提供可在其他 MCP 客户端和命令行中使用的简历导出器。
 
 ## 包含 Skill
 
@@ -15,10 +15,26 @@
 |---|---|
 | **mock-interviewer** | 严格面试官 — 基于简历按模块顺序提问、追问、评分 |
 | **interview-coach** | 面试教练 — 结合简历提供 STAR 拆解、参考答案、追问预警 |
+| **resume-to-interview-md** | 简历题库导出器 — 生成 Markdown 面试题库并保存到桌面 |
+
+## 通用入口
+
+除了 Trae Skill，本仓库还提供一个可直接运行的本地导出器和 MCP Tool，适合在其他 MCP 客户端或命令行里使用：
+
+```bash
+pip install -e .
+python -m mock_interviewer_exporter --resume your-resume.pdf
+```
+
+导出器会根据简历的技能、项目和实习经历自动选择题库：网络工程师偏 VLAN/OSPF/NAT/ACL 等，安服与渗透偏 Web 漏洞、应急响应、Linux、WAF 等；文件名和正文标题也会随方向变化。
+
+MCP Tool 名称：`generate_resume_interview_md`
+
+MCP 启动命令：`python -m mock_interviewer_exporter.server`
 
 ## 版本
 
-当前版本：**0.1.1**（版本记录见 [CHANGELOG.md](CHANGELOG.md)）
+当前版本：**0.3.0**（版本记录见 [CHANGELOG.md](CHANGELOG.md)）
 
 版本号约定：`0.X.0 → 0.X.1 → ... → 0.X.9 → 0.(X+1).0`，方便快速确认每次更新。
 
@@ -37,11 +53,12 @@
 - mock-interviewer/   严格面试官 Skill
 - interview-coach/    面试教练 Skill
 - _shared/            两个 Skill 共享的简历解析逻辑（必须一并安装）
+- resume-to-interview-md/ 简历导出 Skill
 
 操作步骤：
 1. 从上面的仓库下载 .trae/skills/ 下的全部内容（可 clone 仓库或通过 GitHub API 获取）
-2. 把这三个文件夹放到当前工程的 .trae/skills/ 目录下（目录不存在就创建）
-3. 确认 _shared 文件夹也复制了，否则两个 Skill 都无法正常解析简历
+2. 把这四个文件夹放到当前工程的 .trae/skills/ 目录下（目录不存在就创建）
+3. 确认 _shared 文件夹也复制了，否则几个 Skill 都无法正常解析简历
 4. 安装完成后提示我重启 Trae IDE 或刷新 Skill 列表
 
 安装后用法：上传简历说「帮我模拟面试」启动面试官；面试中卡住说「不会」切换教练。
@@ -77,6 +94,12 @@
 上传简历后说出触发词即可：
 
 > "帮我模拟面试" / "mock interview" / "针对我的简历面试我"
+
+### resume-to-interview-md
+
+上传简历后说：
+
+> "帮我生成面试题 md" / "把简历导出成题库" / "保存到桌面"
 
 ### interview-coach
 

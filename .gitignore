@@ -6,6 +6,11 @@
 # Python
 __pycache__/
 *.pyc
+*.egg-info/
+build/
+dist/
+.bug-hunter/
+.tmp-verify/
 
 # IDE
 .vscode/
